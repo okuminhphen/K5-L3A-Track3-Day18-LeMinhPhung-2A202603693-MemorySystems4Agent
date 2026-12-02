@@ -5,7 +5,7 @@
 - **Họ và tên:** Lê Minh Phụng
 - **MSSV:** 2A202603693
 - **Link repo:** `https://github.com/okuminhphen/K5-L3A-Track3-Day18-LeMinhPhung-2A202603693-MemorySystems4Agent`
-- **Commit gốc trước khi làm bài:** `fab9df1` *(cập nhật hash commit nộp bài mới nhất sau khi `git commit` và `git push`)*
+- **Commit code & log đã chạy:** `7ffe7d6` (trên nhánh `main`, từ commit gốc `fab9df1`)
 - **Môi trường thực tế:** Python `3.12.2`, Windows (PowerShell)
 - **Lệnh cài đặt và kiểm chứng từ root repo:**
 
